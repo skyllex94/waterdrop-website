@@ -1,0 +1,66 @@
+MicronVPN — Spanish (MX) ASO Tracking (v1)
+=============================================
+Locale: es-MX (serves Mexico + US Spanish-language devices)
+Submitted: 2026-11-24 | Check back: ~2-3 weeks after approval
+
+LIVE METADATA (exact strings submitted)
+---------------------------------------
+Title (24):    VPN for iPad - MicronVPN
+Subtitle (30): Super VPN Pro Privado Y Seguro
+Keywords (95): gratis,rapido,rapida,segura,proteccion,privada,wifi,hotspot,turbo,proxy,shield,ubicacion,mexico
+
+MY BETS — nothing else matters until these move
+-----------------------------------------------
+BET 1 — "vpn for ipad" (TITLE, exact):
+  vpn for ipad 31/1 + free vpn for ipad 40/4. Soft, device-specific,
+  nothing squats it. If this doesn't rank top 10, the locale has a problem.
+BET 2 — "super vpn pro" (SUBTITLE, exact):
+  Your call against the giant. super single is guarded (58/40) — the bet is
+  that the exact 3-word phrase + pro tail slips under the fight. Watch only.
+BET 3 — hotspot family (PROVEN — first install came from here):
+  vpn hotspot shield 26/15, RANK #13 US, 1 install, 0.33% CVR.
+  This set covers it via hotspot+shield+wifi WITHOUT the brand phrase.
+
+RANK TRACKING (bets only)
+------------------------------------------------------------------------
+Term               | Vol | Diff | Rank Now | Last Check | Notes
+-------------------|-----|------|----------|------------|------------------------
+vpn                |  90 |   79 | Unranked |            | head term, in title — ignore rank
+for                |  -- |   -- | Unranked |            | stop word, no value
+ipad               |  -- |   -- | Unranked |            | BET 1 core (fam: 31/1, 40/4)
+micronvpn          |  -- |   -- | Unranked |            | own brand tail
+super              |  58 |   40 | Unranked |            | BET 2 core — giant-adjacent, watch
+pro                |  43 |   66 | Unranked |            | squat-guard tail
+privado            |  -- |   -- | Unranked |            | trust word (privada ref: 30)
+seguro             |  -- |   -- | Unranked |            | trust word
+gratis             |  -- |   -- | Unranked |            | money word — expect top mover
+hotspot            |  66 |   -- | Unranked |            | BET 3 core — PROVEN (see below)
+shield             |  41 |    0 | Unranked |            | BET 3 core — Diff 0
+turbo              |  54 |   11 | Unranked |            | speed angle, green
+
+NOTE 1 — THE 1 INSTALL (why hotspot is a bet)
+----------------------------------------------
+US set, 2026-11-24: "vpn hotspot shield" hit rank #13 and drove the app's
+FIRST tracked install (0.33% CVR). Brand phrase stays OUT of metadata
+(Pango trademark). If any hotspot row moves first here, double down there.
+
+HOLE FLAGGED — vpn para iphone
+------------------------------
+"vpn para iphone" (26) is UNCOVERED — no iphone token in this set.
+Say the word and I swap ubicacion -> iphone (stays 95 chars).
+
+PARKED (in metadata, not tracked unless they move: rapido, rapida, segura,
+proteccion, privada, wifi, proxy, ubicacion, mexico)
+
+DO NOT CHASE
+------------
+All brands (nord/express/surfshark/proton/pia/tunnelbear/mullvad/windscribe/
+cyberghost/stark/hma/ipvanish...); country terms without server proof;
+tv terms without tvOS binary.
+
+NEXT REVIEW
+-----------
+Date: ________  Ratings: ________  Installs trend: ________
+Bet 1 (vpn for ipad): ________  Bet 2 (super vpn pro): ________
+Bet 3 (hotspot fam): ________
+Action: ____________________________________________________

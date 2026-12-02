@@ -1,0 +1,63 @@
+MicronVPN — US ASO Tracking (v1)
+====================================
+Submitted: 2026-11-24 | Check back: ~2-3 weeks after approval
+Baseline: 46 ratings | 4.5 stars | Rank: Unranked almost everywhere
+
+LIVE METADATA (exact strings submitted)
+---------------------------------------
+Title (23):    Privacy VPN - MicronVPN
+Subtitle (24): Fast Turbo Secure Shield
+Keywords (98): safe,grade,military,blocker,devices,turbo,client,proxy,private,wifi,security,free,iphone,vbn,speed,socks
+
+RANK TRACKING — update the LAST CHECK column each review
+--------------------------------------------------------
+Term                    | Vol | Diff | Rank Now | Last Check | Notes
+------------------------|-----|------|----------|------------|------------------------
+privacy vpn             |  21 |    0 | Unranked |            | TARGET #1 — exact title match
+fast                    |  50 |    0 | Unranked |            | subtitle
+secure                  |  47 |   22 | Unranked |            | subtitle (covers secure vpn 59/29)
+shield                  |  41 |    0 |      210 |            | DEFEND — was slipping (-17)
+turbo                   |  54 |   11 | Unranked |            | subtitle
+safe                    |  46 |    2 | Unranked |            |
+grade                   |  44 |    0 | Unranked |            | pair with military
+military                |  46 |   15 | Unranked |            | pair with grade
+blocker                 |  43 |    2 | Unranked |            | adblocker feature angle
+devices                 |  37 |    0 | Unranked |            | multi-device angle
+client                  |  34 |    0 | Unranked |            | pair with proxy
+proxy                   |  57 |   31 |      225 |            | HOLDING — climbing (+11)
+private                 |  52 |   23 | Unranked |            |
+wifi                    |  52 |   34 | Unranked |            | phrase-driven (see below)
+security                |  47 |   16 | Unranked |            |
+free                    |  64 |   90 | Unranked |            | phrase-only, never head term
+iphone                  |  -- |   -- | Unranked |            | fill from Apptweak
+vbn (typo)              |  68 |   -- | Unranked |            | lottery ticket — cut if zero
+speed                   |  52 |   15 | Unranked |            |
+socks                   |  52 |   15 | Unranked |            | socks-proxy angle
+secure vpn              |  59 |   29 | Unranked |            | via subtitle+title combo
+turbo fast              |  23 |    9 | Unranked |            | adjacent in subtitle
+wifi blocker            |  32 |   11 | Unranked |            | via wifi+blocker
+wifi security           |  20 |    3 | Unranked |            | via wifi+security
+proxy client            |  22 |    4 | Unranked |            | via proxy+client
+private vpn             |  47 |   26 | Unranked |            | via private+title vpn
+vpn proxy master (old)  |  57 |   34 | Unranked |            | legacy brand term (watch fade)
+proxy master (old)      |  25 |   41 |      153 |            | legacy brand term (watch fade)
+
+PRIVACY VPN — COMPETITOR WATCH (user intel, 2026-11-24)
+------------------------------------------------------
+#1 holder: 89 reviews | #2 holder: 53 reviews | Us: 46 ratings
+Verdict: same league — contestable. Re-check their counts each review;
+if #1 is flat/declining expect flip within ~1 month of indexing.
+
+DO NOT CHASE (excluded on purpose)
+----------------------------------
+vpn (90/79), free vpn (72/64), super vpn (71/42), super unlimited family
+(giant-held — Diff lies when #1 is entrenched), all brand terms (nord,
+express, surfshark, proton, pia, tunnelbear, mullvad, windscribe,
+cyberghost, stark, 1.1.1.1), country terms, vpn tv (needs tvOS binary),
+non-English US terms (phase 2 option).
+
+NEXT REVIEW
+-----------
+Date: ________  Ratings: ________  Installs trend: ________
+Movers up: ________________________  Movers down: ________________________
+Action: ____________________________________________________

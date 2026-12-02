@@ -351,9 +351,9 @@ export default function Home() {
                 className="card-hover group rounded-3xl border border-white/[0.08] bg-deep/60 p-6"
               >
                 <div className="text-3xl">{g.emoji}</div>
-                {g.slug === "how-to-get-water-out-of-airpods" && (
+                {g.slug === "can-airpods-survive-washing-machine" && (
                   <p className="mt-3 inline-block rounded-full bg-amber-400/10 px-3 py-1 text-[11px] font-bold uppercase tracking-widest text-amber-300">
-                    🔥 Most popular fix
+                    🔥 Most searched fix
                   </p>
                 )}
                 <h3 className="mt-3 font-bold leading-snug text-white group-hover:text-cyan-200">{g.title}</h3>

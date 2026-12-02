@@ -9,7 +9,124 @@ import AppleMark from "@/components/AppleMark";
 import SiteHeader from "@/components/SiteHeader";
 import WaterRemovalWizard from "@/components/WaterRemovalWizard";
 
-const GUIDE_UPDATED = "2026-09-11";
+const GUIDE_UPDATED = "2026-12-02";
+
+// Topical clusters — winner hub links to satellites, satellites link back to hub.
+// GSC Nov 2026: AirPods-water cluster = ~67% of impressions. Washing-machine = hub.
+const RELATED_MAP: Record<string, string[]> = {
+  "can-airpods-survive-washing-machine": [
+    "how-to-get-water-out-of-airpods",
+    "airpods-one-side-quiet-after-water",
+    "airpods-crackling-static-after-water",
+  ],
+  "how-to-get-water-out-of-airpods": [
+    "can-airpods-survive-washing-machine",
+    "3-ways-to-get-water-out-of-airpods",
+    "airpods-one-side-quiet-after-water",
+  ],
+  "3-ways-to-get-water-out-of-airpods": [
+    "how-to-get-water-out-of-airpods",
+    "can-airpods-survive-washing-machine",
+    "airpods-one-side-quiet-after-water",
+  ],
+  "airpods-one-side-quiet-after-water": [
+    "how-to-get-water-out-of-airpods",
+    "can-airpods-survive-washing-machine",
+    "airpods-crackling-static-after-water",
+  ],
+  "airpods-crackling-static-after-water": [
+    "how-to-get-water-out-of-airpods",
+    "airpods-one-side-quiet-after-water",
+    "can-airpods-survive-washing-machine",
+  ],
+  "washed-airpods-still-muffled": [
+    "can-airpods-survive-washing-machine",
+    "how-to-get-water-out-of-airpods",
+    "airpods-one-side-quiet-after-water",
+  ],
+  "does-applecare-cover-washed-airpods": [
+    "can-airpods-survive-washing-machine",
+    "how-to-get-water-out-of-airpods",
+    "dropped-iphone-in-water-speaker-muffled",
+  ],
+  "airpods-through-dryer-vs-washer": [
+    "can-airpods-survive-washing-machine",
+    "how-to-get-water-out-of-airpods",
+    "airpods-crackling-static-after-water",
+  ],
+  "liquid-detected-iphone": [
+    "dropped-iphone-in-water-speaker-muffled",
+    "how-to-get-water-out-of-iphone-speaker",
+    "water-eject-not-working",
+  ],
+  "dropped-iphone-in-water-speaker-muffled": [
+    "how-to-get-water-out-of-iphone-speaker",
+    "liquid-detected-iphone",
+    "water-eject-not-working",
+  ],
+  "how-to-get-water-out-of-iphone-speaker": [
+    "dropped-iphone-in-water-speaker-muffled",
+    "liquid-detected-iphone",
+    "water-eject-not-working",
+  ],
+  "water-eject-not-working": [
+    "water-eject-shortcut-vs-app",
+    "how-to-create-water-eject-shortcut",
+    "how-to-get-water-out-of-iphone-speaker",
+  ],
+  "iphone-earpiece-low-volume": [
+    "how-to-clean-iphone-speaker-dust",
+    "how-to-get-water-out-of-iphone-speaker",
+    "decibel-meter-speaker-test",
+  ],
+};
+
+// Inline interactive tool embeds — turns impressions into tool uses.
+// device must be "iphone" | "airpods" for WaterRemovalWizard initialDevice.
+const WIZARD_MAP: Record<string, { device: "iphone" | "airpods"; kicker: string; blurb: string }> = {
+  "can-airpods-survive-washing-machine": {
+    device: "airpods",
+    kicker: "Washed them? Run the rescue right here",
+    blurb:
+      "Don't wait for them to dry on their own — washed buds need fine-speaker ejection + overnight drying. Pre-set to AirPods Heavy wash. Run it now, wipe, then dry outside the case.",
+  },
+  "how-to-get-water-out-of-airpods": {
+    device: "airpods",
+    kicker: "Run the AirPods eject right here",
+    blurb:
+      "Connected your buds? Run the fine-speaker program below without leaving this page. Wipe the mesh between cycles.",
+  },
+  "airpods-one-side-quiet-after-water": {
+    device: "airpods",
+    kicker: "Even them out — run it on the quiet bud",
+    blurb:
+      "Wear only the quiet bud for focused cycles, then compare with a stereo test. Pre-set to AirPods — pick Muffled sound.",
+  },
+  "airpods-crackling-static-after-water": {
+    device: "airpods",
+    kicker: "Calm the crackle — run it right here",
+    blurb:
+      "Turn ANC off first, then run AirPods cycles below. If crackle fades mid-run, that's the mesh clearing.",
+  },
+  "liquid-detected-iphone": {
+    device: "iphone",
+    kicker: "While the port dries — check the speakers",
+    blurb:
+      "No tone dries a charging port — use airflow + wireless charging for that. But the same splash likely hit your speaker mesh. Run the iPhone check below to verify speakers survived.",
+  },
+  "dropped-iphone-in-water-speaker-muffled": {
+    device: "iphone",
+    kicker: "Dunked it? Run the eject right here",
+    blurb:
+      "Speaker-down, max volume, 2–3 cycles with wipes between. Pre-set to iPhone Heavy exposure — start now.",
+  },
+  "how-to-get-water-out-of-iphone-speaker": {
+    device: "iphone",
+    kicker: "Run the 60-second fix right here",
+    blurb:
+      "Max volume, speaker-down on a cloth. Pre-set to iPhone — hit start and watch for droplets.",
+  },
+};
 
 export function generateStaticParams() {
   return GUIDES.map((g) => ({ slug: g.slug }));
@@ -41,7 +158,16 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
   const g = GUIDE_CONTENT[params.slug];
   if (!g) notFound();
 
-  const related = GUIDES.filter((x) => x.slug !== g.slug).slice(0, 3);
+  const bySlug = new Map(GUIDES.map((x) => [x.slug, x]));
+  const wanted = RELATED_MAP[g.slug] ?? [];
+  const related =
+    wanted
+      .map((s) => bySlug.get(s))
+      .filter((x): x is (typeof GUIDES)[number] => Boolean(x))
+      .slice(0, 3)
+      .concat(GUIDES.filter((x) => x.slug !== g.slug && !wanted.includes(x.slug)).slice(0, 3))
+      .slice(0, 3);
+  const wizard = WIZARD_MAP[g.slug];
   const faqLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -141,6 +267,28 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
               <li key={s.title}><strong>{s.title}:</strong> {s.detail}</li>
             ))}
           </ol>
+
+          {wizard && g.slug !== "3-ways-to-get-water-out-of-airpods" && g.slug !== "how-to-create-water-eject-shortcut" && (
+            <div className="not-prose mt-8">
+              <div className="rounded-3xl border border-cyan-400/30 bg-cyan-400/[0.04] p-4 sm:p-6">
+                <p className="text-center text-sm font-bold uppercase tracking-[0.18em] text-cyan-300">
+                  {wizard.kicker}
+                </p>
+                <p className="mx-auto mt-1 max-w-md text-center text-[13px] leading-6 text-slate-400">
+                  {wizard.blurb}
+                </p>
+                <div className="mt-4">
+                  <WaterRemovalWizard initialDevice={wizard.device} />
+                </div>
+                <p className="mt-3 text-center text-xs text-slate-500">
+                  Prefer manual tones?{" "}
+                  <Link href="/tools/water-eject-sound" className="font-semibold text-cyan-300 underline underline-offset-4 hover:text-cyan-200">
+                    Open the free tone player →
+                  </Link>
+                </p>
+              </div>
+            </div>
+          )}
 
           {g.slug === "3-ways-to-get-water-out-of-airpods" && (
             <div className="not-prose mt-8">

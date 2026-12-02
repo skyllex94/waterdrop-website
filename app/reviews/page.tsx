@@ -38,29 +38,25 @@ function Stars() {
 
 const reviewLd = {
   "@context": "https://schema.org",
-  "@type": "ItemList",
-  name: "WaterDrop App Store reviews",
-  itemListElement: REVIEWS.map((r, i) => ({
-    "@type": "ListItem",
-    position: i + 1,
-    item: {
-      "@type": "Review",
-      author: { "@type": "Person", name: r.name },
-      datePublished: r.date,
-      reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
-      reviewBody: r.quote,
-      name: r.title,
-    },
-  })),
-};
-
-const aggregateLd = {
-  "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   name: "Water Eject Airpods: WaterDrop",
   applicationCategory: "UtilitiesApplication",
   operatingSystem: "iOS 15.1+",
   aggregateRating: { "@type": "AggregateRating", ratingValue: RATING_VALUE, ratingCount: RATING_COUNT },
+  review: REVIEWS.map((r) => ({
+    "@type": "Review",
+    itemReviewed: {
+      "@type": "SoftwareApplication",
+      name: "Water Eject Airpods: WaterDrop",
+      applicationCategory: "UtilitiesApplication",
+      operatingSystem: "iOS 15.1+",
+    },
+    author: { "@type": "Person", name: r.name },
+    datePublished: r.date,
+    reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
+    reviewBody: r.quote,
+    name: r.title,
+  })),
 };
 
 const breadcrumbLd = {
@@ -76,7 +72,6 @@ export default function ReviewsPage() {
   return (
     <main className="min-h-screen bg-[#0A1730]">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(aggregateLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
 
       <SiteHeader

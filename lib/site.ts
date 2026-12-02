@@ -21,15 +21,15 @@ export type GuideCard = {
 
 export const GUIDES: GuideCard[] = [
   {
-    slug: "3-ways-to-get-water-out-of-airpods",
-    title: "3 Ways to Get Water Out of AirPods (Safe + Actually Works)",
-    shortTitle: "3 ways to dry AirPods",
-    description:
-      "Water in your AirPods? These are the 3 safe ways that actually work — quick dry-out, sound ejection, and the test-and-wait check — plus which free tools to use for each step.",
-    keyword: "ways to get water out of airpods",
-    readMinutes: 6,
-    emoji: "💦",
-  },
+      slug: "3-ways-to-get-water-out-of-airpods",
+      title: "3 Ways to Get Water Out of AirPods (Safe Method That Saved $250 Pairs)",
+      shortTitle: "3 ways to dry AirPods",
+      description:
+        "Washed, rained on, or sweaty AirPods? The 3 safe ways that actually work — dry-out, AirPods-tuned sound ejection, test-and-wait — with free tools for each step. No rice, no heat.",
+      keyword: "ways to get water out of airpods",
+      readMinutes: 6,
+      emoji: "💦",
+    },
   {
     slug: "how-to-get-water-out-of-airpods",
     title: "How to Get Water Out of AirPods: Water Eject Fix That Works (2026)",
@@ -45,21 +45,51 @@ export const GUIDES: GuideCard[] = [
     title: "Can AirPods Survive the Washing Machine? Honest Odds + Rescue Plan",
     shortTitle: "Washed AirPods survival",
     description:
-      "Just washed your AirPods? Don't panic — many survive. Realistic survival odds by model, the dryer mistake that kills them, and the rescue plan that saved $250 AirPods Pro.",
+      "Just washed your AirPods? Will they still work? Many survive — Pro 2, 4th gen included. Odds by model, washer-and-dryer warning, and the eject + overnight rescue that saved $250 pairs.",
     keyword: "can airpods survive washing machine",
-    readMinutes: 6,
+    readMinutes: 7,
     emoji: "🌀",
   },
   {
-    slug: "airpods-one-side-quiet-after-water",
-    title: "One AirPod Quieter Than the Other After Water? Fix It",
-    shortTitle: "One AirPod quiet",
+    slug: "washed-airpods-still-muffled",
+    title: "Washed AirPods Still Muffled? Second-Day Fix That Clears Residue (2026)",
+    shortTitle: "Still muffled after wash",
     description:
-      "Left AirPod whisper-quiet after getting wet while the right is fine? Why water hits one bud harder, how to check balance vs. blockage, and the per-bud eject routine that evens them out.",
-    keyword: "one airpod quieter than the other after water",
+      "Washed your AirPods, dried them, but still muffled or tinny? Detergent residue needs a second-day routine — de-wax, focused eject, 24-hr dry, stereo test. Most clear here.",
+    keyword: "washed airpods still muffled",
     readMinutes: 5,
-    emoji: "🔉",
+    emoji: "🧼",
   },
+  {
+    slug: "does-applecare-cover-washed-airpods",
+    title: "Does AppleCare Cover Washed AirPods? Cost + What to Say (2026)",
+    shortTitle: "AppleCare washed AirPods",
+    description:
+      "Washed AirPods and wondering about AppleCare+? Water damage rules, single-bud replacement vs full pair cost, what Geniuses actually ask, and what to try before you pay.",
+    keyword: "does applecare cover washed airpods",
+    readMinutes: 5,
+    emoji: "🧾",
+  },
+  {
+    slug: "airpods-through-dryer-vs-washer",
+    title: "AirPods Through the Dryer (Not Just Washer)? Odds + Rescue (2026)",
+    shortTitle: "Dryer vs washer",
+    description:
+      "Washer is survivable — dryer heat is the real killer. Why heat + water destroys batteries and glue, how to triage after a dryer cycle, and when to stop and call Apple.",
+    keyword: "airpods through dryer",
+    readMinutes: 5,
+    emoji: "🔥",
+  },
+  {
+    slug: "airpods-one-side-quiet-after-water",
+    title: "One AirPod Quieter After Water? Per-Bud Fix That Evens Them Out (2026)",
+      shortTitle: "One AirPod quiet",
+      description:
+        "Left AirPod whisper-quiet after water but right is fine? Rule out balance in 60 secs, then run the focused per-bud eject routine — wipe, solo cycles, stereo test. Evens out most pairs.",
+      keyword: "one airpod quieter than the other after water",
+      readMinutes: 5,
+      emoji: "🔉",
+    },
   {
     slug: "airpods-crackling-static-after-water",
     title: "AirPods Crackling or Static After Getting Wet? Causes + Fix",
@@ -152,10 +182,10 @@ export const GUIDES: GuideCard[] = [
     },
     {
       slug: "liquid-detected-iphone",
-      title: "iPhone Liquid Detected? What to Do + How Long to Dry (2026)",
+      title: "Liquid Detected in Lightning / USB-C? Don't Charge — Do This First (2026)",
       shortTitle: "Liquid detected alert",
       description:
-        "iPhone says liquid detected in the Lightning or USB-C port? Exact drying timetable, emergency override risks, wireless charging path, and the dry-but-still-alert fix.",
+        "Seeing 'Liquid Detected'? Unplug now. 30-min to 24-hr drying timetable, when Emergency Override is safe, how to charge with MagSafe tonight, + the dry-but-still-alerting fix.",
       keyword: "liquid detected iphone",
       readMinutes: 7,
       emoji: "🔌",

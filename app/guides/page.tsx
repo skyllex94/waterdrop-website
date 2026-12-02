@@ -29,11 +29,14 @@ const CATEGORIES: { heading: string; blurb: string; slugs: string[] }[] = [
     heading: "AirPods rescue",
     blurb: "Washed, rained on, or sweaty buds — bring them back.",
     slugs: [
-      "3-ways-to-get-water-out-of-airpods",
-      "how-to-get-water-out-of-airpods",
       "can-airpods-survive-washing-machine",
+      "washed-airpods-still-muffled",
+      "airpods-through-dryer-vs-washer",
+      "how-to-get-water-out-of-airpods",
+      "3-ways-to-get-water-out-of-airpods",
       "airpods-one-side-quiet-after-water",
       "airpods-crackling-static-after-water",
+      "does-applecare-cover-washed-airpods",
     ],
   },
   {
@@ -161,9 +164,9 @@ export default function GuidesIndexPage() {
                         {g.readMinutes} min
                       </span>
                     </div>
-                    {g.slug === "how-to-get-water-out-of-airpods" && (
+                    {g.slug === "can-airpods-survive-washing-machine" && (
                       <p className="mt-3 inline-block rounded-full bg-amber-400/10 px-3 py-1 text-[11px] font-bold uppercase tracking-widest text-amber-300">
-                        🔥 Most popular fix
+                        🔥 Most searched fix
                       </p>
                     )}
                     <h3 className="mt-3 font-bold leading-snug text-white group-hover:text-cyan-200">

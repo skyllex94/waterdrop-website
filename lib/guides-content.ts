@@ -133,22 +133,154 @@ export const GUIDE_CONTENT: Record<string, GuideFull> = {
       "Take a photo of the case light status now. If you end up at Apple, that timeline helps.",
     ],
     faqs: [
-      { q: "What are the odds my AirPods survive the washing machine?", a: "No official numbers exist, but user reports skew surprisingly positive when the buds skip the dryer: many come back fully with ejection plus overnight drying. Odds drop hard with dryer heat, a hot wash, or days of delay before drying." },
+      { q: "What are the odds my AirPods survive the washing machine?", a: "No official numbers exist, but user reports skew surprisingly positive when the buds skip the dryer: many come back fully with ejection plus overnight drying. Odds drop hard with dryer heat, a hot wash, or days of delay before drying. See the model breakdown below — Pro and 3rd/4th gen survive most often in reviews." },
+      { q: "Will AirPods survive the washing machine?", a: "Often yes — if you skip the dryer and act fast. Will = same answer as can: shake them out, don't charge, run 3–5 AirPods eject cycles, then dry buds outside the case overnight. Most survivors sound muffled tonight and normal tomorrow. Dryer heat is what flips will to won't." },
+      { q: "Do AirPods survive the washing machine?", a: "Many do. Dozens of WaterDrop reviews are full wash cycles — squealing or muffled at first, then back to normal after eject cycles plus overnight drying outside the case. Doubles as proof: if they still power on and pair, the mesh is usually just wet, not dead." },
+      { q: "Will my AirPods still work after the washing machine?", a: "Test in order: do they pair? Do they charge (after fully drying)? Do they play, even muffled? Pair + charge + muffled sound = very fixable — run the rescue on this page. No pairing or no light after 48 dry hours = likely hardware, check our AppleCare washed-AirPods costs before buying a new pair." },
+      { q: "Will AirPods 5 survive the washing machine?", a: "There is no AirPods 5 yet — you probably mean AirPods Pro 2 or AirPods 4, the current models people wash most. Both use the same IPX4 splash resistance (not wash-proof) and both show up in wash-survival reviews. Follow the same rescue: no charge, no dryer, AirPods eject, overnight dry. Pro models need extra ANC-mic drying time." },
+      { q: "Can AirPods survive the washing machine and dryer?", a: "Washer alone: often. Washer plus dryer: much worse — heat melts adhesives, stresses batteries, and bakes detergent into the mesh. Cool everything fully, then try one eject session plus 48 hours dry. Full triage is on our dryer-vs-washer page — be honest after two dry days if there's rattling or no charging." },
+      { q: "How do AirPods survive the washing machine?", a: "Three reasons: tiny tight seams limit ingress, buds spend most of the cycle powered idle (no current to short), and wash water is relatively clean. They die afterward from charging wet pins or dryer heat — not the wash itself. That's why no-charge plus air-dry saves so many." },
       { q: "My AirPods went through the dryer too — is there any hope?", a: "Less, but not zero. Let them cool fully, then run the same rescue: dry, eject cycles, 48 hours of air. Heat-plus-water is the worst combo, so be honest with yourself if there's rattling or no charging after two dry days." },
       { q: "The case went through the wash as well. Now what?", a: "Dry it open and upside down for at least 48 hours and don't charge it until then. Corroded pins are the usual case-killer. Test it with the buds only after everything is fully dry." },
     ],
     sections: [
-      { heading: "Why the dryer is the real killer", body: ["Water alone rarely destroys electronics that are powered off — it's water PLUS energy. A dryer adds sustained heat that softens adhesives, stresses the coin-cell batteries, and fuses detergent minerals into the acoustic mesh while driving moisture deeper into seams. Every 'my AirPods died in the wash' story that ends badly seems to involve heat. Cold wash plus fast air-drying is a rescue; hot dryer is a funeral."] },
+      { heading: "Will vs can vs do — same answer, different wording", body: ["Google shows this page for can, will, will my, do, and even singular will an airpod survive phrasings — the intent is identical: did I just lose $250? Short answer for all of them: if they pair and the case light responds after drying, you're in the fixable camp. Muffled, squeaky, or one-side-quiet after a wash is mesh water plus detergent film, and that clears with the eject-plus-dry routine above. Still muffled on day two? That's residue, not death — our still-muffled-after-wash guide covers the second-day session."] },
+      { heading: "Survival odds by model: Pro 2, AirPods 4, Max", body: ["AirPods Pro 1st & 2nd gen: most wash-survival stories in reviews — better seals, but ANC mics clog easily so expect squealing and give them the longest dry. AirPods 3rd/4th gen (what many mean by AirPods 5): simpler acoustics, same routine, usually fewer cycles. AirPods Max: cups hold water like bowls — pop cushions off, air 48 hours, eject at moderate volume. No model is wash-proof (IPX4 is splash-only, case not rated), but no model is auto-dead from one cold wash either."] },
+      { heading: "Why the dryer is the real killer", body: ["Water alone rarely destroys electronics that are powered off — it's water PLUS energy. A dryer adds sustained heat that softens adhesives, stresses the coin-cell batteries, and fuses detergent minerals into the acoustic mesh while driving moisture deeper into seams. Every 'my AirPods died in the wash' story that ends badly seems to involve heat. Cold wash plus fast air-drying is a rescue; hot dryer is a funeral. Full comparison: our dryer-vs-washer rescue."] },
       { heading: "What to realistically expect tomorrow", body: ["Best case (most common): muffled or squeaky tonight, clearly better after eject cycles, fully normal by tomorrow. Middle case: one bud lags — focused sessions plus a second dry day usually close the gap. Worst case: silent bud, no charging light, no pairing after 48 dry hours — that's hardware, and no tone will fix it. You'll know which camp you're in by day two."] },
+    ],
+  },
+
+  "washed-airpods-still-muffled": {
+    slug: "washed-airpods-still-muffled",
+    title: "Washed AirPods Still Muffled? Second-Day Fix That Clears Residue (2026)",
+    shortTitle: "Still muffled after wash",
+    description:
+      "Washed your AirPods, dried them, but still muffled or tinny? Detergent residue needs a second-day routine — de-wax, focused eject, 24-hr dry, stereo test. Most clear here.",
+    keyword: "washed airpods still muffled",
+    readMinutes: 5,
+    emoji: "🧼",
+    intro: [
+      "You did everything right — shook them out, ran eject, dried overnight — but day two still sounds muffled, tinny, or distant. Don't buy replacements yet: post-wash muffle that survives day one is almost always detergent + softener residue coating the mesh, not a dead driver.",
+      "Water evaporates. Detergent doesn't. That film keeps the mesh stiff until you break it loose with a second focused session plus a full dry. This is the exact second-day routine behind most 'saved my $250' reviews — including buds that failed rice, silica, and generic eject apps first.",
+    ],
+    steps: [
+      { title: "De-wax and de-gunk first (2 minutes)", detail: "Wax plus detergent is what seals mesh shut. With a dry soft brush, gently clear the speaker mesh and mic vents. Pop Pro tips off and dry under the silicone cup — that hidden puddle re-wets buds overnight. No pins, no alcohol drips." },
+      { title: "Run a focused residue session", detail: "Connect buds, phone volume to max, run an AirPods-tuned eject program for 3–5 short cycles, wiping the mesh between every run. Expect to see slightly cloudy moisture on the cloth — that's residue leaving, and it's a good sign." },
+      { title: "Second full dry day, buds OUT of case", detail: "Park buds mesh-down in airflow, out of the case, case open and upside down. Silica nearby if you have it. Don't charge to 'test' — wet pins corrode. This day does more than the first, because now the bulk water is gone and residue can flake off." },
+      { title: "Stereo verdict test", detail: "Play the same bassy / vocal / bright tracks at identical volume. Run a left/right balance test and a quick call. Even and clear? You're back. One bud still lags? Give that bud solo cycles — our one-quiet-AirPod guide covers the per-bud routine." },
+    ],
+    waterdrop: [
+      { title: "AirPods mode, not speaker blast", detail: "Tiny drivers need the fine-speaker frequency. Washed-bud saves in reviews credit this specific mode after generic tones did nothing." },
+      { title: "Score each bud separately", detail: "Washes hit buds unevenly. Use the 15+ sound tests to score left vs. right — the quiet one gets extra solo cycles." },
+      { title: "Start from the hub if you skipped day one", detail: "If you haven't done the full wash triage (no charge, no dryer, shake + wipe), read our washed-AirPods survival guide first — this page is day two." },
+    ],
+    tips: [
+      "Cloudy wipe residue = progress. Keep going until wipes come back clean and dry.",
+      "Don't use ANC to test on day two — wet mics exaggerate muffle. Test in Off mode.",
+      "Detergent smell that lingers means residue remains — another dry day beats more volume.",
+      "Gym sweat causes the same film over months. Monthly 60-second maintenance prevents repeats.",
+    ],
+    faqs: [
+      { q: "Why are my AirPods still quiet after washing and drying?", a: "Bulk water is gone but detergent and softener film remains on the mesh, stiffening it. A second de-wax plus focused eject session plus another 24-hour dry clears most of these — residue needs time, not just volume." },
+      { q: "How many eject cycles do washed AirPods need?", a: "Plan on two sessions: 3–5 cycles on day one, then 3–5 more on day two after drying. Reviews of full wash cycles report up to an hour total across cycles plus overnight drying. Short bursts with wipes beat one long blast." },
+      { q: "When should I give up on washed AirPods?", a: "Zero sound, no charging light, or no pairing after 48 dry hours plus proper eject sessions means hardware, not moisture. Rattling at low volume when bone dry is also hardware. Take your timeline to Apple and ask about single-bud replacement." },
+    ],
+    sections: [
+      { heading: "Why day two is different from day one", body: ["Day one removes water. Day two removes what water left behind: surfactants, softener oils, and mineral film. Those dry into a stiff coating that damps the mesh exactly like water does — which is why buds sound 'still wet' when they're actually dry but dirty. Mechanical clearing (gentle brushing) plus vibration plus time is the only combo that breaks that film without tearing the mesh."] },
+      { heading: "The full wash rescue order", body: ["No charge, no dryer on discovery. Shake, wipe, separate buds from case. AirPods eject cycles with wipes. Overnight dry outside the case. Second-day residue session (this page). Stereo verdict. If you jumped straight to day two, loop back to our can-AirPods-survive-the-washing-machine hub for the day-one triage — order matters more than intensity."] },
+    ],
+  },
+
+  "does-applecare-cover-washed-airpods": {
+    slug: "does-applecare-cover-washed-airpods",
+    title: "Does AppleCare Cover Washed AirPods? Cost + What to Say (2026)",
+    shortTitle: "AppleCare washed AirPods",
+    description:
+      "Washed AirPods and wondering about AppleCare+? Water damage rules, single-bud replacement vs full pair cost, what Geniuses actually ask, and what to try before you pay.",
+    keyword: "does applecare cover washed airpods",
+    readMinutes: 5,
+    emoji: "🧾",
+    intro: [
+      "Short answer: AppleCare+ for Headphones covers accidental damage including a wash — minus a service fee per incident — while the standard 1-year warranty does not cover water at all. Out-of-warranty single-bud replacement is far cheaper than a new pair, and it's what most washed-bud owners actually need.",
+      "But don't book the Genius Bar on day one. Most washed AirPods that still power on and pair come back with ejection plus 48 hours of drying — and Apple's own triage starts with 'did you dry them fully?' Do the rescue first, document your timeline, then go in knowing exactly which replacement to ask for.",
+    ],
+    steps: [
+      { title: "Check what you actually have", detail: "Settings > Bluetooth > ⓘ next to your AirPods > AppleCare status, or check coverage.apple.com with the serial (on the case lid). AppleCare+ for Headphones = accidental damage covered with fee. No AppleCare = out-of-warranty battery/service pricing per bud or case." },
+      { title: "Finish the free rescue before paying", detail: "No charge, no dryer. Shake, wipe, AirPods eject cycles, 48 hours dry outside the case. Test pairing, charging light, and left/right sound. If they come back, you saved the fee entirely — the majority of wash reports end here." },
+      { title: "Isolate bud vs. case vs. both", detail: "One bud dead but case charges? Ask for single-bud replacement. Case dead but buds live? Case-only service is cheapest. Nothing pairs or charges? Full replacement. Knowing which piece failed saves you from paying for a whole set." },
+      { title: "What to say at Apple", detail: "Bring the timeline: wash temp, dryer yes/no, drying hours, eject attempts, current symptoms per bud. Say 'accidental water exposure, dried 48 hours, left bud [symptom], right bud [symptom]'. Techs triage accident damage differently from defects — honesty gets faster service, not denial." },
+    ],
+    waterdrop: [
+      { title: "Prove which bud is hurt before you go", detail: "Run left/right stereo tests and note the gap. 'Left 50% quieter after wash, right normal' gets you a single-bud quote instead of a full-pair quote." },
+      { title: "Document the rescue", detail: "Screenshot before/after dB readings. A log of 'eject + 48h dry, still silent left bud' is exactly what support asks for — and it proves you didn't fry wet pins by charging early." },
+      { title: "Try the hub rescue first", detail: "Our washing-machine survival guide has the full day-one triage reviewers used for $250 saves. Do that before paying any fee." },
+    ],
+    tips: [
+      "Never mention the dryer as an afterthought — heat damage changes the diagnosis. Lead with it.",
+      "Don't attempt home disassembly. Prying buds kills any service eligibility instantly.",
+      "Keep the case even if buds die — a live case plus one replacement bud beats a full set.",
+      "Salt/chlorine washes corrode faster than fresh. Say 'detergent wash' vs 'pool' upfront.",
+    ],
+    faqs: [
+      { q: "Does Apple warranty cover water-damaged AirPods?", a: "No — the standard 1-year warranty excludes accidental water damage. AppleCare+ for Headphones covers accidents including washes, subject to a per-incident service fee and incident limits." },
+      { q: "How much is a single AirPod replacement?", a: "Apple prices single buds and cases individually — typically well under a new pair. Check Apple's repair pricing page for your model (Pro vs 3rd/4th gen vs Max differ). AppleCare+ lowers it to the service fee if you have incidents left." },
+      { q: "Will Apple know my AirPods went through the wash?", a: "They'll ask what happened, and residue plus corrosion tells its own story. Be honest with the timeline — accident coverage under AppleCare+ expects accidents. Misleading them risks denial." },
+      { q: "Should I try water eject before Apple?", a: "Yes if buds power on and pair — ejection plus 48 hours drying resolves most wash muffle. No if there's zero power, no pairing, or rattling when dry — that's hardware, go straight to service." },
+    ],
+    sections: [
+      { heading: "AppleCare+ vs warranty vs no coverage", body: ["Standard warranty: manufacturing defects only, water excluded. AppleCare+ for Headphones: accidental damage including drops and water, per-incident fee, limited incidents. No coverage: out-of-warranty per-piece pricing — single bud or case alone is dramatically cheaper than a full retail pair, so always ask for per-piece quotes first."] },
+      { heading: "Dryer changes everything", body: ["Cold wash plus fast drying is a rescue. Dryer heat plus water melts adhesives, stresses batteries, and bakes minerals in — Apple's triage treats heat damage as more severe. If the dryer was involved, say so immediately and expect replacement rather than repair. Our dryer-vs-washer breakdown explains why."] },
+    ],
+  },
+
+  "airpods-through-dryer-vs-washer": {
+    slug: "airpods-through-dryer-vs-washer",
+    title: "AirPods Through the Dryer (Not Just Washer)? Odds + Rescue (2026)",
+    shortTitle: "Dryer vs washer",
+    description:
+      "Washer is survivable — dryer heat is the real killer. Why heat + water destroys batteries and glue, how to triage after a dryer cycle, and when to stop and call Apple.",
+    keyword: "airpods through dryer",
+    readMinutes: 5,
+    emoji: "🔥",
+    intro: [
+      "Washer? Surprisingly survivable. Dryer? That's the one that kills AirPods. Cold water rarely destroys powered-off electronics — sustained dryer heat melts internal adhesives, cooks the coin-cell batteries, and bakes detergent minerals permanently into the acoustic mesh while driving moisture deeper into seams.",
+      "If your buds did a full dryer cycle, be honest with yourself: odds are worse, but not zero. Cool them fully, then run this triage once. Two dry days decides it — and what you do in the first hour matters more than anything.",
+    ],
+    steps: [
+      { title: "Cool down, do NOT charge (first hour)", detail: "Pull buds and case out, separate everything. No charger, no 'test pairing' while hot — heat plus current is what fries boards. Let everything reach room temperature, then shake mesh-down and wipe contacts." },
+      { title: "Inspect for heat tells", detail: "Warped tips, loose mesh, rattling when shaken gently, swollen case fit, or a chemical smell = heat damage, not just water. Note which bud shows what — Apple will ask, and uneven damage means one bud may still be savable." },
+      { title: "One careful eject + dry attempt", detail: "Once cool and wiped, connect (if they pair), phone volume to max, run 2–3 AirPods eject cycles max, wiping between runs. Then buds OUT of the case, case open upside down, 48 hours airflow. No more blasting — heat-weakened drivers don't need punishment." },
+      { title: "48-hour verdict", detail: "Pairs and plays, even if dull? Keep drying — some dryer survivors come back slowly. No power, no pairing, no charge light, or rattling at low volume when bone dry after 48 hours? That's hardware. Stop running tones and price a single-bud replacement." },
+    ],
+    waterdrop: [
+      { title: "Test, don't punish", detail: "Use the 15+ sound tests at moderate volume to assess — a smooth sweep with dropouts is drying; rattling at 20% volume is damage. The free dB meter logs whether anything is actually improving." },
+      { title: "Start from the washer hub if no dryer", detail: "If it was washer-only, your odds are far better — follow our can-AirPods-survive-the-washing-machine rescue instead. This page is specifically for heat exposure." },
+      { title: "Document for AppleCare", detail: "Wash temp, dryer heat setting, cycle length, cooling time, symptoms per bud. 'High heat, 60 min, cooled 2 hrs, left silent / right muffled' gets you an accurate quote fast." },
+    ],
+    tips: [
+      "The dryer kills more AirPods than the wash itself. Never put wet buds 'in the dryer to dry them' — air only.",
+      "Swollen buds or cases are battery damage. Stop, don't charge, recycle via Apple.",
+      "Keep a dead case if buds live — cases are cheaper to replace than buds.",
+      "Future-proof: a $5 mesh laundry bag in every wash load prevents the next rescue.",
+    ],
+    faqs: [
+      { q: "Can AirPods survive the dryer?", a: "Rarely fully, sometimes partially. Light/low-heat short cycles have survivors; high-heat full cycles usually kill at least one bud or the case battery. Cool fully, try one eject plus 48-hour dry — if nothing pairs or charges after that, it's replacement time." },
+      { q: "Why is the dryer worse than the washer?", a: "Water alone on powered-off electronics often dries clean. Dryer heat adds energy: softening glue, stressing lithium cells, and fusing detergent minerals into the mesh while pushing moisture deeper. Cold wash plus air-dry is a rescue; hot dryer is Damage." },
+      { q: "My AirPods went through washer AND dryer — any hope?", a: "Less, but triage once: cool, wipe, 2–3 eject cycles if they pair, 48 hours dry, then judge. One live bud plus a replacement single is still a win over a full pair — check AppleCare accidental pricing." },
+    ],
+    sections: [
+      { heading: "Washer vs dryer damage compared", body: ["Washer: cold water, tumbling, detergent film — mesh blockage and temporary shorts, usually reversible with ejection and drying. Dryer: sustained 50–70°C heat plus tumbling — adhesive softening, battery stress and swelling risk, mineral baking, seam moisture driving. That's why wash-only stories skew positive and dryer stories skew toward single or full replacement."] },
+      { heading: "When to stop trying", body: ["Stop and call Apple if: swelling anywhere, no power/pairing after 48 dry hours, rattling distortion at low volume when bone dry, or case light stuck red/amber across cables. More tones won't fix heat hardware — they just waste the 14-day incident window if you have AppleCare+."] },
     ],
   },
 
   "airpods-one-side-quiet-after-water": {
     slug: "airpods-one-side-quiet-after-water",
-    title: "One AirPod Quieter Than the Other After Water? Fix It",
+    title: "One AirPod Quieter After Water? Per-Bud Fix That Evens Them Out (2026)",
     shortTitle: "One AirPod quiet",
     description:
-      "Left AirPod whisper-quiet after getting wet while the right is fine? Why water hits one bud harder, how to check balance vs. blockage, and the per-bud eject routine that evens them out.",
+      "Left AirPod whisper-quiet after water but right is fine? Rule out balance in 60 secs, then run the focused per-bud eject routine — wipe, solo cycles, stereo test. Evens out most pairs.",
     keyword: "one airpod quieter than the other after water",
     readMinutes: 5,
     emoji: "🔉",
@@ -477,15 +609,15 @@ export const GUIDE_CONTENT: Record<string, GuideFull> = {
 
   "liquid-detected-iphone": {
     slug: "liquid-detected-iphone",
-    title: "iPhone Liquid Detected? What to Do + How Long to Dry (2026)",
+    title: "Liquid Detected in Lightning / USB-C? Don't Charge — Do This First (2026)",
     shortTitle: "Liquid detected alert",
     description:
-      "iPhone says liquid detected in the Lightning or USB-C port? Exact drying timetable, emergency override risks, wireless charging path, and the dry-but-still-alert fix.",
+      "Seeing 'Liquid Detected'? Unplug now. 30-min to 24-hr drying timetable, when Emergency Override is safe, how to charge with MagSafe tonight, + the dry-but-still-alerting fix.",
     keyword: "liquid detected iphone",
     readMinutes: 7,
     emoji: "🔌",
     intro: [
-      "You plug in your iPhone and instead of charging you get 'Liquid Detected in Lightning/USB-C Connector' — and charging is now blocked. Don't panic, and don't force it: that block exists because electricity plus wet pins corrodes the connector into permanent damage. The alert is your phone protecting itself.",
+      "TL;DR: Unplug both ends now. Light splash = 30–60 min airflow, real dunk = 5 hrs minimum, worst case = 24 hrs connector-down with a fan. Charge wirelessly meanwhile — never force Emergency Override overnight. Details below.",
       "Here's the exact protocol: what the different alerts mean, the drying timetable Apple actually specifies (30 minutes vs. 5 hours vs. 24 hours), how to charge in the meantime, when Emergency Override is and isn't safe — and what to do when the port looks bone dry but the warning won't go away.",
     ],
     steps: [
@@ -525,10 +657,10 @@ export const GUIDE_CONTENT: Record<string, GuideFull> = {
 
   "3-ways-to-get-water-out-of-airpods": {
     slug: "3-ways-to-get-water-out-of-airpods",
-    title: "3 Ways to Get Water Out of AirPods (Safe + Actually Works)",
+    title: "3 Ways to Get Water Out of AirPods (Safe Method That Saved $250 Pairs)",
     shortTitle: "3 ways to dry AirPods",
     description:
-      "Water in your AirPods? These are the 3 safe ways that actually work — quick dry-out, sound ejection, and the test-and-wait check — plus which free tools to use for each step.",
+      "Washed, rained on, or sweaty AirPods? The 3 safe ways that actually work — dry-out, AirPods-tuned sound ejection, test-and-wait — with free tools for each step. No rice, no heat.",
     keyword: "ways to get water out of airpods",
     readMinutes: 6,
     emoji: "💦",

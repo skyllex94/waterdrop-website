@@ -69,10 +69,19 @@ export default function FrequencyPlayer() {
 
       const gain = ctx.createGain();
       gain.gain.setValueAtTime(0.0001, ctx.currentTime);
-      gain.gain.exponentialRampToValueAtTime(0.9, ctx.currentTime + 0.5);
+      gain.gain.exponentialRampToValueAtTime(1.0, ctx.currentTime + 0.3);
+
+      // Compressor squeezes max loudness out without clipping.
+      const compressor = ctx.createDynamicsCompressor();
+      compressor.threshold.value = -6;
+      compressor.knee.value = 0;
+      compressor.ratio.value = 20;
+      compressor.attack.value = 0.002;
+      compressor.release.value = 0.1;
 
       osc.connect(gain);
-      gain.connect(ctx.destination);
+      gain.connect(compressor);
+      compressor.connect(ctx.destination);
       osc.start();
 
       ctxRef.current = ctx;
